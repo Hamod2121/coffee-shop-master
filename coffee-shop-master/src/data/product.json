@@ -1,0 +1,154 @@
+[
+  {
+    "id": "hot-americano",
+    "displayName": "امريكانو ",
+    "type": "hot",
+    "price": 14,
+    "description": "قهوة ساخنة كلاسيكية مصنوعة من جرعة من الإسبريسو والماء الساخن",
+    "image": "/images/coffee/hot-americano.jpeg"
+  },
+  {
+    "id": "hot-cappuccino",
+    "displayName": "كابتشينو",
+    "type": "hot",
+    "price": 12,
+    "description": "قهوة غنية ورغوية تحتوي على كميات متساوية من الإسبريسو والحليب المبخر والرغوة",
+    "image": "/images/coffee/hot-cappuccino.jpeg"
+  },
+  {
+    "id": "hot-caramel-macchiato",
+    "displayName": "كراميل ماكياتو",
+    "type": "hot",
+    "price": 18,
+    "description": "إسبريسو مخملي وحليب مبخر يعلوه رذاذ كراميل فاخر",
+    "image": "/images/coffee/hot-caramel-macchiato.jpg"
+  },
+  {
+    "id": "hot-chocolate",
+    "displayName": "هوت تشوكلت",
+    "type": "hot",
+    "price": 25,
+    "description": "شوكولاتة ساخنة كريمية ولذيذة، مثالية لعشاق الشوكولاتة",
+    "image": "/images/coffee/hot-chocolate.jpg"
+  },
+  {
+    "id": "hot-espresso",
+    "displayName": "اسبريسو",
+    "type": "hot",
+    "price": 12,
+    "description": "جرعة قوية ومركزة من الإسبريسو، خيار عشاق القهوة الحقيقيين",
+    "image": "/images/coffee/hot-espresso.jpeg"
+  },
+  {
+    "id": "hot-fiter-coffee",
+    "displayName": "قهوة اليوم",
+    "type": "hot",
+    "price": 5,
+    "description": "قهوة سوداء",
+    "image": "/images/coffee/hot-fiter-coffee.jpeg"
+  },
+  {
+    "id": "hot-flat-white",
+    "displayName": "فلات وايت",
+    "type": "hot",
+    "price": 14,
+    "description": "قهوة مخملية مع الإسبريسو والرغوة الدقيقة، للحصول على نكهة سلسة ومتوازنة",
+    "image": "/images/coffee/hot-flat-white.jpg"
+  },
+  {
+    "id": "hot-latte",
+    "displayName": "لاتيه",
+    "type": "hot",
+    "price": 14,
+    "description": "الإسبريسو الممزوج بالحليب المبخر، يعطي مذاقاً ناعماً وكريمياً",
+    "image": "/images/coffee/hot-latte.jpeg"
+  },
+  {
+    "id": "hot-matcha-latte",
+    "displayName": "ماتشا",
+    "type": "hot",
+    "price": 14,
+    "description": "مزيج مريح من شاي الماتشا الأخضر والحليب المبخر لتجربة فريدة ومهدئة",
+    "image": "/images/coffee/hot-matcha-latte.jpeg"
+  },
+  {
+  "id": "hot-mocha",
+  "displayName": "موكا ساخنة",
+  "type": "hot",
+  "price": 15,
+  "description": "قهوة إسبريسو ممزوجة بالشوكولاتة الغنية والحليب المبخر، مشروب دافئ بطعم شوكولاتة لذيذ.",
+  "image": "/images/coffee/hot-mocha.jpeg"
+},
+{
+  "id": "iced-americano",
+  "displayName": "أمريكانو مثلج",
+  "type": "iced",
+  "price": 18,
+  "description": "قهوة باردة محضّرة من إسبريسو مخفف بالماء البارد وتُقدّم مع الثلج.",
+  "image": "/images/coffee/iced-americano.jpeg"
+},
+{
+  "id": "iced-cappuccino",
+  "displayName": "كابتشينو مثلج",
+  "type": "iced",
+  "price": 13,
+  "description": "نسخة باردة ومنعشة من الكابتشينو الكلاسيكي مع إسبريسو وحليب بارد ورغوة.",
+  "image": "/images/coffee/iced-cappuccino.jpg"
+},
+{
+  "id": "iced-caramel-macchiato",
+  "displayName": "كراميل ماكياتو مثلج",
+  "type": "iced",
+  "price": 13,
+  "description": "إسبريسو بارد مع حليب بارد ولمسة نهائية من صوص الكراميل.",
+  "image": "/images/coffee/iced-caramel-macchiato.jpeg"
+},
+{
+  "id": "iced-cold-brew-latte",
+  "displayName": "كولد برو لاتيه",
+  "type": "iced",
+  "price": 20,
+  "description": "قهوة كولد برو ناعمة ممزوجة بالحليب البارد لتحضير لاتيه بارد كريمي.",
+  "image": "/images/coffee/iced-cold-brew-latte.jpeg"
+},
+{
+  "id": "iced-cold-brew",
+  "displayName": "كولد برو",
+  "type": "iced",
+  "price": 25,
+  "description": "قهوة كولد برو قوية ومنعشة، مثالية لأيام الحر.",
+  "image": "/images/coffee/iced-cold-brew.jpeg"
+},
+{
+  "id": "iced-green-tea",
+  "displayName": "شاي أخضر مثلج",
+  "type": "iced",
+  "price": 10,
+  "description": "شاي أخضر بارد ومنعش، غني بمضادات الأكسدة.",
+  "image": "/images/coffee/iced-green-tea.jpeg"
+},
+{
+  "id": "iced-latte",
+  "displayName": "لاتيه مثلج",
+  "type": "iced",
+  "price": 13,
+  "description": "إسبريسو بارد ممزوج بالحليب البارد، مشروب منعش ومليء بالطاقة.",
+  "image": "/images/coffee/iced-latte.jpeg"
+},
+{
+  "id": "iced-matcha",
+  "displayName": "ماتشا مثلجة",
+  "type": "iced",
+  "price": 18,
+  "description": "شاي ماتشا أخضر بارد يُقدّم مع الثلج، مشروب منعش وحيوي.",
+  "image": "/images/coffee/iced-matcha.jpeg"
+},
+{
+  "id": "iced-mocha",
+  "displayName": "موكا مثلجة",
+  "type": "iced",
+  "price": 15,
+  "description": "قهوة باردة ممزوجة بالشوكولاتة والإسبريسو، مشروب شوكولاتة بارد غني.",
+  "image": "/images/coffee/iced-mocha.jpeg"
+}
+]
